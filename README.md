@@ -1,0 +1,2 @@
+# IMU-Gyroscope-Accelerometer-Magnometer--DataAugmentation-PhysicsInformed
+There are various open source IMU datasets regarding topics such as HAR(Human activity recognition), but there is a scarsity in open source IMU datasets for logistics, shipping, industrial use cases, and port operations. therefore this repo is put to place to augment through physics informed augmentation methods with great accuracy.
